@@ -1,25 +1,40 @@
-# Opa, eu sou o Matheus Teixeira 👋
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/player-profile.png">
+    <img src="./assets/player-profile.gif" width="960" alt="Matheus Teixeira, desenvolvedor full stack na Synvia. Terminal animado com os projetos pessoais: squad, line e hub.">
+  </picture>
+</div>
 
-**Dev full stack na Synvia. Também construo ferramentas pra devs.**
+## 👾 Player profile
 
-Comecei no suporte, investigando problemas de quem usava o sistema. Hoje trabalho da interface à API e levo comigo o hábito de entender onde o fluxo trava antes de mexer no código.
+Comecei no suporte, do lado de quem ouve «travou aqui» e vai atrás de descobrir onde. Hoje sou **dev full stack na Synvia**. Nos projetos pessoais, faço ferramentas pra situações que conheço de perto: tentar ler código numa call, se perder entre terminais e descobrir tarde demais que um agente ficou esperando resposta.
 
-## Projetos pessoais
+## 🕹️ Quests pessoais
 
-| App | O que resolve |
-| --- | --- |
-| **`>_squad`** | Calls em que várias pessoas podem compartilhar a tela ao mesmo tempo, com nitidez pra ler código. |
-| **`>_line`** | Organiza terminais e agentes de código por worktree do Git e permite revisar o diff no mesmo lugar. |
-| **`>_hub`** | Uma bolha no desktop pra abrir e atualizar os apps e ver quando um agente precisa de atenção. |
+### 🎙️ `>_squad` · Pair programming sem dar zoom na call
 
-Feitos com **TypeScript, React, Electron e WebRTC**.
+Duas pessoas podem compartilhar a tela ao mesmo tempo. O código continua legível, dá pra transmitir o terminal ao vivo e a PR que alguém cola no canal já aparece com o status do GitHub.
 
-[Conheça os apps ↗](https://vzr-vizor.tech/)
+[`> explorar squad`](https://vzr-vizor.tech/squad)
 
-## No trabalho
+### 🖥️ `>_line` · Uma worktree pra cada frente de trabalho
 
-Na **Synvia**, atuo em produtos de pesquisa clínica e automação.
+Acompanho sessões do Claude Code, Codex e Gemini CLI por projeto e worktree. Quando uma tarefa acaba, abro o diff no mesmo lugar e reviso trecho por trecho.
 
-- **Synvia Bio** — gestão de estudos de bioequivalência, com acompanhamento de participantes, exames e relatórios. `Angular` · `NestJS` · `MySQL`
-- **Synvia AI** — automação de processos com editor visual de workflows e integrações com IA generativa. `Next.js` · `Elixir/Phoenix` · `PostgreSQL`
-- **Synvia Article AI** — organização e análise de artigos científicos, com compilação de referências. `Next.js` · `PostgreSQL` · `Python`
+[`> explorar line`](https://vzr-vizor.tech/line)
+
+### 🔔 `>_hub` · A bolha que chama quando um agente trava
+
+Fica no canto do desktop, instala e atualiza os apps e mostra quantos agentes estão esperando por mim.
+
+[`> explorar hub`](https://vzr-vizor.tech/)
+
+**Stack dos apps** · `TypeScript` `React` `Electron` `WebRTC` `LiveKit`
+
+## 🧪 Modo campanha · Synvia
+
+| Projeto | O que a gente constrói | Stack |
+| --- | --- | --- |
+| **Synvia Bio** | Gestão de estudos de bioequivalência, dos participantes e exames aos relatórios. | `Angular` `NestJS` `MySQL` |
+| **Synvia AI** | Editor visual pra montar workflows e automatizar processos com IA generativa. | `Next.js` `Elixir/Phoenix` `PostgreSQL` |
+| **Synvia Article AI** | Organização e análise de artigos científicos, com compilação de referências. | `Next.js` `PostgreSQL` `Python` |
