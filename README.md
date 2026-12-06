@@ -7,9 +7,9 @@
 
 ## 🕹️ Vizor · Ecossistema de desenvolvimento
 
-O **Vizor** é um ecossistema de desenvolvimento que eu construo pra conectar o trabalho do time com o que acontece na máquina de cada dev. São três aplicações integradas pra colaborar em call, trabalhar em issues do GitHub e acompanhar agentes de código.
+O **Vizor** é um projeto pessoal que nasceu da vontade de juntar os apps que eu já usava pra desenvolver software e fazer esse conjunto rodar com mais fluidez. Quis explorar até onde dava pra ir com um ecossistema de apps integrados, pensado pra quem escreve código, que vai da conversa com o time ao trabalho no terminal.
 
-**Uma quest no Vizor** começa com uma issue na aba GitHub do `>_squad`. Dá pra mandar a tarefa pro `>_line`, onde você confirma o pedido e começa numa worktree. Se um agente precisar de resposta, o `>_hub` avisa. Na hora de revisar com o time, dá pra mandar um ponto do código do `>_line` direto pra sessão de trabalho no `>_squad`.
+Hoje, LLMs e agentes de código já fazem parte dessa rotina. No Vizor, quis trazer pro mesmo fluxo o que acontece na call, no repositório e nas sessões com agentes. Dá pra discutir um trecho de código com o time, retomar a tarefa na worktree certa e receber um aviso quando um agente estiver esperando uma decisão sua.
 
 | Aplicação | O que você faz nela |
 | --- | --- |
@@ -23,7 +23,7 @@ O **Vizor** é um ecossistema de desenvolvimento que eu construo pra conectar o 
 
 ## 👾 Player profile
 
-Comecei no suporte, do lado de quem ouve «travou aqui» e vai atrás de descobrir onde. Hoje sou **dev full stack na Synvia**, trabalhando da interface à API. É desse dia a dia que saem ideias pro Vizor, como conseguir ler código numa call ou achar a worktree certa quando chega um pedido de revisão.
+Comecei no suporte, do lado de quem ouve «travou aqui» e vai atrás de descobrir onde. Hoje sou **dev full stack na Synvia**, trabalhando da interface à API.
 
 ## 🧪 Modo campanha · Synvia
 
