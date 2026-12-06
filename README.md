@@ -1,35 +1,29 @@
 <div align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/player-profile.png">
-    <img src="./assets/player-profile.gif" width="960" alt="Matheus Teixeira, desenvolvedor full stack na Synvia. Terminal animado com os projetos pessoais: squad, line e hub.">
+    <img src="./assets/player-profile.gif" width="960" alt="Matheus Teixeira, desenvolvedor full stack na Synvia. Vizor, ecossistema de desenvolvimento com squad, line e hub integrados.">
   </picture>
 </div>
 
+## 🕹️ Vizor · Ecossistema de desenvolvimento
+
+O **Vizor** é um ecossistema de desenvolvimento que eu construo pra conectar o trabalho do time com o que acontece na máquina de cada dev. São três aplicações integradas pra colaborar em call, trabalhar em issues do GitHub e acompanhar agentes de código.
+
+**Uma quest no Vizor** começa com uma issue na aba GitHub do `>_squad`. Dá pra mandar a tarefa pro `>_line`, onde você confirma o pedido e começa numa worktree. Se um agente precisar de resposta, o `>_hub` avisa. Na hora de revisar com o time, dá pra mandar um ponto do código do `>_line` direto pra sessão de trabalho no `>_squad`.
+
+| Aplicação | O que você faz nela |
+| --- | --- |
+| [**`>_squad`**](https://vzr-vizor.tech/squad) | Conversa em canais, compartilha várias telas com código legível na mesma call e acompanha issues e PRs do GitHub. |
+| [**`>_line`**](https://vzr-vizor.tech/line) | Organiza terminais e agentes por worktree, acompanha sessões do Claude Code, Codex e Gemini CLI e revisa o diff trecho por trecho. |
+| [**`>_hub`**](https://vzr-vizor.tech/) | Instala, abre e atualiza os outros apps pela bolha do desktop. Também avisa quando um agente precisa de atenção. |
+
+**Stack do Vizor** · `TypeScript` `React` `Electron` `WebRTC` `LiveKit`
+
+[**`> explorar o Vizor`**](https://vzr-vizor.tech/)
+
 ## 👾 Player profile
 
-Comecei no suporte, do lado de quem ouve «travou aqui» e vai atrás de descobrir onde. Hoje sou **dev full stack na Synvia**. Nos projetos pessoais, faço ferramentas pra situações que conheço de perto: tentar ler código numa call, se perder entre terminais e descobrir tarde demais que um agente ficou esperando resposta.
-
-## 🕹️ Quests pessoais
-
-### 🎙️ `>_squad` · Pair programming sem dar zoom na call
-
-Duas pessoas podem compartilhar a tela ao mesmo tempo. O código continua legível, dá pra transmitir o terminal ao vivo e a PR que alguém cola no canal já aparece com o status do GitHub.
-
-[`> explorar squad`](https://vzr-vizor.tech/squad)
-
-### 🖥️ `>_line` · Uma worktree pra cada frente de trabalho
-
-Acompanho sessões do Claude Code, Codex e Gemini CLI por projeto e worktree. Quando uma tarefa acaba, abro o diff no mesmo lugar e reviso trecho por trecho.
-
-[`> explorar line`](https://vzr-vizor.tech/line)
-
-### 🔔 `>_hub` · A bolha que chama quando um agente trava
-
-Fica no canto do desktop, instala e atualiza os apps e mostra quantos agentes estão esperando por mim.
-
-[`> explorar hub`](https://vzr-vizor.tech/)
-
-**Stack dos apps** · `TypeScript` `React` `Electron` `WebRTC` `LiveKit`
+Comecei no suporte, do lado de quem ouve «travou aqui» e vai atrás de descobrir onde. Hoje sou **dev full stack na Synvia**, trabalhando da interface à API. É desse dia a dia que saem ideias pro Vizor, como conseguir ler código numa call ou achar a worktree certa quando chega um pedido de revisão.
 
 ## 🧪 Modo campanha · Synvia
 
